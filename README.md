@@ -56,5 +56,10 @@ sudo systemctl restart nbfc_service
 
 ## Licença
 
-Projeto distribuído sob licença MIT.
+O instalador (`instalar_nbfc_predator.sh`) e este README são distribuídos sob a licença MIT (`LICENSE`).
+
+O arquivo `Acer Predator G3-572.json` é uma versão modificada do perfil que acompanha o NBFC, de autoria de Chandradeep Dey, com as curvas de ventoinha alteradas em 2026 por engsoft7. Ele segue a licença do NBFC, a GPL-3.0 (`LICENSES/GPL-3.0.txt`), e não a MIT.
+
+- NoteBook FanControl: https://github.com/hirschmann/nbfc
+- NBFC-Linux: https://github.com/nbfc-linux/nbfc-linux
 
